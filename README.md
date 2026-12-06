@@ -117,6 +117,7 @@
 - [Google Cloud Solutions](https://gcp.solutions) - Real business cases solutions with diagrams on GCP.
 - [saas tenant isolation strategies](https://d1.awsstatic.com/whitepapers/saas-tenant-isolation-strategies.pdf) - Isolating Resources in a Multi-Tenant Environment
 - [design patterns for multi-tenancy](https://www.nagarro.com/en/blog/architectural-design-patterns-aws-multi-tenancy) - Architectural design patterns for multi-tenancy on AWS
+- [aws-ip-ranges-cloud-security-mcp](https://github.com/theluckystrike/aws-ip-ranges-cloud-security-mcp) - Zero-key MCP server for inspecting live AWS IP prefixes, regions, and service network ranges.
 
 
 ## Serverless Architecture

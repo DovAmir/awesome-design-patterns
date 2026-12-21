@@ -1,4 +1,4 @@
-# Awesome Software and Architectural Design Patterns
+# Awesome Agentic Software and Architectural Design Patterns
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](contributing.md) [![Gitter](https://badges.gitter.im/repo.svg)](https://app.gitter.im/#/room/#awesome-design-patterns_Lobby:gitter.im)
 

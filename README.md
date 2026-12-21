@@ -1,8 +1,8 @@
-# Awesome Agentic Software and Architectural Design Patterns
+# Awesome Software and Architectural Design Patterns
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](contributing.md) [![Gitter](https://badges.gitter.im/repo.svg)](https://app.gitter.im/#/room/#awesome-design-patterns_Lobby:gitter.im)
 
-> A curated list of design pattern resources for agentic software, architecture and agentic engineering.
+> A curated list of design pattern resources for software, architecture and agentic engineering.
 
 A [software design pattern](https://en.wikipedia.org/wiki/Software_design_pattern) is a general, reusable solution to a commonly occurring problem within a given context. This list collects catalogs of such patterns, from classic object-oriented design to building and working with AI agents. Every resource describes several patterns, not one.
 
@@ -195,85 +195,104 @@ A [software design pattern](https://en.wikipedia.org/wiki/Software_design_patter
 
 ## General Architecture
 
-- [Patterns of Enterprise Application Architecture](https://martinfowler.com/eaaCatalog/) - Martin Fowler's catalog of enterprise application architecture patterns. `catalog` `2002`
-- [Software Architecture Guide](https://martinfowler.com/architecture/) - Martin Fowler's hub for architecture styles and patterns. `guide` `living`
-- [Software Architecture Patterns](https://www.oreilly.com/content/software-architecture-patterns/) - Mark Richards' report on layered, event-driven, microkernel, microservices and space-based architectures. `guide` `2015`
-- ⭐ [System Design Primer](https://github.com/donnemartin/system-design-primer) - Guide to designing large-scale systems. `guide` `living`
-- [Reactive Design Patterns](https://www.reactivedesignpatterns.com/categories.html) - Fault-tolerance, replication, message-flow and flow-control patterns from Roland Kuhn's book. `catalog` `2017`
+- ⭐ [System Design Primer](https://github.com/donnemartin/system-design-primer) - Guide to designing large-scale systems, covering caching, replication, partitioning, queues and their trade-offs. `guide` `living`
+- [Software Architecture Guide](https://martinfowler.com/architecture/) - Martin Fowler's hub for application and enterprise architecture articles and pattern catalogs. `guide` `living`
+- [Patterns of Enterprise Application Architecture](https://martinfowler.com/eaaCatalog/) - Martin Fowler's catalog of enterprise application patterns for domain logic, data sources, object-relational mapping and session state. `catalog` `2002`
+- [Software Architecture Monday](https://developertoarchitect.com/lessons/) - Mark Richards' free series of more than 220 short lessons on architecture styles, patterns, anti-patterns and trade-offs. `guide` `living`
+- [Patterns of Legacy Displacement](https://martinfowler.com/articles/patterns-legacy-displacement/) - Thoughtworks catalog of patterns for incrementally replacing legacy systems, such as Event Interception and Transitional Architecture. `catalog` `2024`
+- [Domain-Driven Design Reference](https://www.domainlanguage.com/ddd/reference/) - Eric Evans' free summary of every pattern and definition in domain-driven design, from bounded contexts to aggregates. `catalog` `2015`
+- [EDA Visuals](https://eda-visuals.boyney.io/) - David Boyne's collection of one-page visuals on event-driven architecture patterns, event design and messaging pitfalls. `catalog` `living`
+- [C4 Model](https://c4model.com/) - Simon Brown's set of hierarchical abstractions and diagram types for describing software architecture. `guide` `living`
+- [Architectural Decision Records](https://adr.github.io/) - Community hub of decision record templates, decision-making practices and tooling. `guide` `living`
 - [InnerSource Patterns](https://patterns.innersourcecommons.org/) - Patterns for applying open source practices inside an organization. `catalog` `living`
 
 ## Cloud & Serverless
 
-- ⭐ [AWS Cloud Design Patterns](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/introduction.html) - Implementations of circuit breaker, saga, strangler fig, transactional outbox and other patterns. `catalog` `living`
-- [AWS Prescriptive Guidance Patterns](https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/welcome.html) - Large library of step-by-step implementation patterns. `catalog` `living`
-- [Google Cloud Architecture Center](https://docs.cloud.google.com/architecture) - Official Google Cloud reference architectures and design guidance. `catalog` `living`
-- [Cloud Computing Patterns](https://www.cloudcomputingpatterns.org/) - Vendor-neutral pattern catalog from the book of the same name. `catalog` `2014`
-- [AWS SaaS Lens](https://docs.aws.amazon.com/wellarchitected/latest/saas-lens/saas-lens.html) - Guidance on silo, pool and bridge tenant isolation patterns. `guide` `living`
-- [Cloud Cost Hacking](https://hackernoon.com/cloud-cost-hacking-fc35fd19985d) - Patterns for reducing cloud costs. `guide` `2019`
+- ⭐ [AWS Cloud Design Patterns](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/introduction.html) - Implementations of circuit breaker, saga, strangler fig, transactional outbox, hexagonal architecture and other patterns. `catalog` `living`
+- [Cloud Application Architecture Patterns](https://kgb1001001.github.io/cloudadoptionpatterns/) - Open, vendor-neutral pattern language behind the O'Reilly book by Kyle Brown, Bobby Woolf and Joseph Yoder. `book` `2025`
+- [Google Cloud Well-Architected Framework](https://docs.cloud.google.com/architecture/framework) - Principles and recommendations across six pillars, plus AI and industry perspectives. `guide` `living`
+- [Google Cloud Deployment Archetypes](https://docs.cloud.google.com/architecture/deployment-archetypes) - Comparison of zonal, regional, multi-regional, global, hybrid and multicloud archetypes with use cases and design considerations. `guide` `living`
 - [Serverless Land Patterns](https://serverlessland.com/patterns) - Collection of serverless integration patterns with deployable templates. `catalog` `living`
-- [Serverless Microservice Patterns for AWS](https://www.jeremydaly.com/serverless-microservice-patterns-for-aws/) - Jeremy Daly's catalog of serverless microservice patterns. `catalog` `2018`
+- [Cloudflare Reference Architectures](https://developers.cloudflare.com/reference-architecture/) - Reference architectures, diagrams and design guides for edge, serverless, AI and zero trust workloads. `catalog` `living`
+- [AWS SaaS Lens](https://docs.aws.amazon.com/wellarchitected/latest/saas-lens/saas-lens.html) - Guidance on silo, pool and bridge tenant isolation patterns. `guide` `2023`
+- [FinOps Framework](https://www.finops.org/framework/) - The FinOps Foundation's operating model of capabilities for understanding and optimizing cloud cost. `guide` `living`
+- [Cloud Cost Hacking](https://hackernoon.com/cloud-cost-hacking-fc35fd19985d) - Patterns for reducing cloud costs. `guide` `2019`
+- [Cloud Strategy](https://architectelevator.com/book/cloudstrategy/) - Gregor Hohpe's decision models for migration, multicloud and hybrid cloud architecture. `book` `2024`
 
 ## Microservices & Distributed Systems
 
-- ⭐ [Microservices.io](https://microservices.io/patterns/) - Chris Richardson's pattern language for microservices. `catalog` `living`
-- [Microservices Antipatterns and Pitfalls](https://www.oreilly.com/content/microservices-antipatterns-and-pitfalls/) - Mark Richards' report on common microservices antipatterns. `guide` `2016`
-- [Sam Newman's Patterns](https://samnewman.io/patterns/) - Short write-ups of strangler fig, branch by abstraction, backends for frontends and other migration patterns. `catalog` `living`
+- ⭐ [Microservices.io](https://microservices.io/patterns/) - Chris Richardson's pattern language for microservices, from service boundaries and sagas to deployment and observability. `catalog` `living`
 - [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html) - The 65 messaging patterns from Hohpe and Woolf. `catalog` `2003`
 - [Patterns of Distributed Systems](https://martinfowler.com/articles/patterns-of-distributed-systems/) - Unmesh Joshi's catalog of consensus, replication and partitioning patterns. `catalog` `2023`
-- [Amazon Builders' Library](https://builder.aws.com/learn/topics/builders-library) - Articles by senior Amazon engineers on retries, backoff, shuffle sharding, idempotency and safe deployments. `guide` `living`
-- [Patterns for API Design](https://api-patterns.org/) - Pattern language of API design and evolution patterns. `catalog` `2022`
+- [Amazon Builders' Library](https://builder.aws.com/learn/topics/builders-library) - Articles by senior Amazon engineers on retries, backoff, load shedding, shuffle sharding, idempotency and safe deployments. `guide` `living`
+- [Jepsen Consistency Models](https://jepsen.io/consistency) - Reference map of transactional and single-object consistency models and the anomalies each one permits. `catalog` `living`
+- [Patterns for API Design](https://api-patterns.org/) - Pattern language of 44 API design and evolution patterns. `catalog` `2022`
+- [Google API Improvement Proposals](https://google.aip.dev/general) - Google's numbered API design rules, including patterns for pagination, long-running operations, field masks and soft delete. `spec` `living`
+- [Zalando RESTful API and Event Guidelines](https://opensource.zalando.com/restful-api-guidelines/) - Open rulebook for REST and event design covering compatibility, pagination, deprecation and event types. `guide` `living`
 - [The Twelve-Factor App](https://12factor.net/) - Methodology for building portable, scalable service applications. `guide` `2011`
 
 ## Data & Analytics
 
-- [Data Engineering Design Patterns](https://github.com/bartosz25/data-engineering-design-patterns-book) - Runnable examples for each pattern in Bartosz Konieczny's O'Reilly book. `book` `2025`
-- [Patterns of Data Engineering](https://www.dedp.online/) - Simon Späti's in-progress online book on data engineering design patterns. `book` `living`
-- ⭐ [Data Pipeline Design Patterns](https://www.startdataengineering.com/post/design-patterns/) - Nine extraction, behavioral and structural pipeline patterns, such as idempotent and self-healing pipelines. `guide` `2022`
-- [Event Streaming Patterns](https://developer.confluent.io/patterns/) - Confluent's catalog of event, stream-processing and compositional patterns. `catalog` `living`
+- ⭐ [Patterns of Data Engineering](https://www.dedp.online/) - Simon Späti's in-progress online book on data engineering design patterns. `book` `living`
+- [Data Engineering Design Patterns](https://github.com/bartosz25/data-engineering-design-patterns-book) - Runnable examples for each pattern in Bartosz Konieczny's O'Reilly book on ingestion, idempotency, data quality and observability. `book` `2025`
+- [Event Streaming Patterns](https://developer.confluent.io/patterns/) - Confluent's catalog of event, stream-processing, table and compositional patterns. `catalog` `living`
+- [Apache Beam Common Pipeline Patterns](https://beam.apache.org/documentation/patterns/overview/) - Official batch and streaming pipeline patterns for file processing, side inputs, state and timers, caching and rate limiting. `catalog` `living`
+- [Airflow Best Practices](https://airflow.apache.org/docs/apache-airflow/stable/best-practices.html) - Official Apache Airflow practices for writing, simplifying and testing orchestration DAGs. `guide` `living`
+- [dbt Best Practices](https://docs.getdbt.com/best-practices) - Guides on project structure, materializations, metrics, real-time data and change data capture. `guide` `living`
 - [Kimball Dimensional Modeling Techniques](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/) - About 80 named techniques for fact tables, dimensions and slowly changing data. `catalog` `2013`
 - [Data Mesh Architecture](https://www.datamesh-architecture.com/) - Components, domain and ingestion patterns, and example tech stacks for data mesh. `guide` `living`
-- [dbt Best Practices](https://docs.getdbt.com/best-practices) - Guides on project structure, materializations, metrics and change data capture. `guide` `living`
-- [AWS Data Analytics Lens](https://docs.aws.amazon.com/wellarchitected/latest/analytics-lens/analytics-lens.html) - Best practices and scenarios for analytics workloads. `guide` `2023`
+- [Open Data Contract Standard](https://bitol-io.github.io/open-data-contract-standard/latest/) - Linux Foundation standard for data contracts, covering schema, data quality, service levels and roles. `spec` `living`
+- [Using Apache Iceberg on AWS](https://docs.aws.amazon.com/prescriptive-guidance/latest/apache-iceberg-on-aws/introduction.html) - Best practices for Iceberg read and write performance, storage, table maintenance and write concurrency. `guide` `2025`
 
 ## Databases
 
 - ⭐ [Use The Index, Luke](https://use-the-index-luke.com/) - Markus Winand's free guide to SQL indexing and query performance across the major databases. `guide` `living`
-- [sqlcheck](https://github.com/jarulraj/sqlcheck) - Detects and explains common SQL anti-patterns. `tool` `living`
+- [Modern SQL](https://modern-sql.com/) - Markus Winand's guide to newer SQL features and their use cases, with per-database support charts. `guide` `living`
 - [PostgreSQL: Don't Do This](https://wiki.postgresql.org/wiki/Don't_Do_This) - Community list of PostgreSQL anti-patterns, each with why not and when it is acceptable. `catalog` `living`
-- [Database Refactoring](https://databaserefactoring.com/) - Pramod Sadalage's catalog of about 70 named database refactorings. `catalog` `2016`
-- [MongoDB Schema Design Patterns](https://www.mongodb.com/docs/manual/data-modeling/design-patterns/) - Official documentation of MongoDB schema design patterns. `catalog` `living`
-- [DynamoDB Best Practices](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/best-practices.html) - Official guidance on DynamoDB data modeling and design. `guide` `living`
-- [Redis Patterns](https://redis.antirez.com/) - About 30 Redis patterns including cache-aside, distributed locking, rate limiting and reliable queues. `catalog` `living`
+- [Squawk Rules](https://squawkhq.com/docs/rules) - The rules of a PostgreSQL migration linter, each documenting an unsafe schema change and its safe alternative. `tool` `living`
+- [Strong Migrations](https://github.com/ankane/strong_migrations) - Catalog of dangerous migration operations for PostgreSQL, MySQL and MariaDB, each with the safe way to do it. `tool` `living`
+- [MySQL for Developers](https://planetscale.com/learn/courses/mysql-for-developers/introduction/course-introduction) - PlanetScale's free course on MySQL schema design, indexing and query patterns such as cursor pagination and deferred joins. `guide` `2023`
+- [MongoDB Schema Design Patterns](https://www.mongodb.com/docs/manual/data-modeling/design-patterns/) - Official documentation of MongoDB schema design patterns, with a companion anti-patterns section. `catalog` `living`
+- [DynamoDB Data Modeling](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/data-modeling.html) - Official building-block patterns such as composite sort keys, sparse indexes and write sharding. `guide` `living`
+- [Redis Patterns](https://redis.antirez.com/) - About 30 Redis patterns including distributed locking, rate limiting, delayed queues and vector search. `catalog` `living`
 
 ## DevOps, Containers & Platform
 
-- ⭐ [Kubernetes Patterns](https://k8spatterns.com/) - Site for the O'Reilly book by Bilgin Ibryam and Roland Huß, with runnable examples. `book` `2023`
-- [Design Patterns for Container-based Distributed Systems](https://research.google/pubs/design-patterns-for-container-based-distributed-systems/) - The paper that defined the sidecar, ambassador and adapter patterns. `paper` `2016`
+- ⭐ [Kubernetes Patterns](https://k8spatterns.com/) - Site for the O'Reilly book by Bilgin Ibryam and Roland Huß, with runnable examples for each pattern. `book` `2023`
+- [DORA Capability Catalog](https://dora.dev/capabilities/) - The technical, process and cultural capabilities that DORA research links to software delivery performance. `catalog` `living`
+- [MinimumCD Practice Guide](https://beyond.minimumcd.org/) - Phased migration path to continuous delivery with anti-patterns, defect fixes and a pipeline reference architecture. `guide` `living`
 - [Patterns for Managing Source Code Branches](https://martinfowler.com/articles/branching-patterns.html) - Martin Fowler's catalog of branching and integration patterns. `catalog` `2020`
-- [AWS Deployment Pipeline Reference Architecture](https://aws-samples.github.io/aws-deployment-pipeline-reference-architecture/) - Reference patterns for application and infrastructure deployment pipelines. `guide` `living`
+- [Infrastructure as Code](https://infrastructure-as-code.com/) - Site for the third edition of Kief Morris's book of patterns for structuring, testing and delivering infrastructure. `book` `2025`
+- [GitOps Patterns](https://github.com/cloudogu/gitops-patterns) - Catalog of operator deployment, repository, promotion and wiring patterns for GitOps. `catalog` `living`
+- [SLSA](https://slsa.dev/spec/v1.2/) - Supply-chain security specification with build and source tracks, levels and a threat catalog. `spec` `living`
 - [CNCF Platforms White Paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/) - Capabilities and patterns of internal developer platforms. `paper` `2023`
+- [Team Topologies Key Concepts](https://teamtopologies.com/key-concepts) - The four team types and three interaction modes for organizing platform and stream-aligned teams. `guide` `living`
 - [Google SRE Book](https://sre.google/sre-book/table-of-contents/) - Free book on reliability practices such as load balancing, overload handling and preventing cascading failures. `book` `2016`
 
 ## Security
 
-- [Open Security Architecture](https://www.opensecurityarchitecture.org/patterns/) - Security architecture patterns mapped to NIST 800-53 controls. `catalog` `living`
 - ⭐ [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) - Concise guidance on authentication, session management, input validation and many other topics. `guide` `living`
+- [OWASP Application Security Verification Standard](https://asvs.owasp.org/) - Catalog of verifiable security requirements for designing, building and testing applications. `spec` `2025`
+- [OWASP Top 10](https://top10.owasp.org/2025/) - The ten most critical web application security risks. `catalog` `2025`
 - [OWASP Top 10 Proactive Controls](https://top10proactive.owasp.org/) - The ten security techniques every project should build in. `guide` `2024`
-- [OWASP Top 10](https://owasp.org/Top10/) - The ten most critical web application security risks. `catalog` `2025`
-- [The Basics of Web Application Security](https://www.martinfowler.com/articles/web-security-basics.html) - Core web application security practices. `guide` `2017`
+- [Open Security Architecture](https://www.opensecurityarchitecture.org/patterns/) - More than 50 security architecture patterns mapped to NIST 800-53 controls. `catalog` `living`
+- [Building Secure and Reliable Systems](https://google.github.io/building-secure-and-reliable-systems/raw/toc.html) - Free Google book on designing for least privilege, understandability, resilience and recovery. `book` `2020`
+- [NIST SP 800-207 Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final) - Zero trust tenets, logical components, deployment models and use cases. `paper` `2020`
+- [CNCF Cloud Native Security Whitepaper](https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/) - Security controls across the develop, distribute, deploy and runtime phases of cloud native systems. `paper` `2022`
+- [MITRE D3FEND](https://d3fend.mitre.org/) - Knowledge graph of defensive countermeasures organized by tactics such as harden, detect, isolate and restore. `catalog` `living`
 - [AWS Well-Architected Security Pillar](https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html) - Best practices for identity, detection, data protection, infrastructure protection and incident response. `guide` `living`
 
 ## Books
 
-- [Agentic Design Patterns](https://books.google.com/books/about/Agentic_Design_Patterns.html?id=QqR20QEACAAJ) - Antonio Gulli's book of 21 agent patterns, one chapter each, with code. `book` `2025`
-- [Design Patterns: Elements of Reusable Object-Oriented Software](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610) - The original catalog of 23 patterns. `book` `1994`
 - ⭐ [Head First Design Patterns](https://wickedlysmart.com/head-first-design-patterns/) - Visual, beginner-friendly introduction to the core patterns. `book` `2020`
-- [Game Programming Patterns](https://gameprogrammingpatterns.com/) - Robert Nystrom's free online book of patterns for game and performance-sensitive code. `book` `2014`
-- [Fundamentals of Software Architecture](https://fundamentalsofsoftwarearchitecture.com/) - Richards and Ford's survey of architecture styles and characteristics. `book` `2020`
-- [Designing Data-Intensive Applications](https://dataintensive.net/) - Martin Kleppmann's reference on replication, partitioning, transactions and stream processing. `book` `2017`
+- [Design Patterns: Elements of Reusable Object-Oriented Software](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610) - The original catalog of 23 patterns. `book` `1994`
+- [Agentic Design Patterns](https://books.google.com/books/about/Agentic_Design_Patterns.html?id=QqR20QEACAAJ) - Antonio Gulli's book of 21 agent patterns, one chapter each, with code. `book` `2025`
+- [Software Architecture Patterns, Antipatterns, and Pitfalls](https://nealford.com/books/sapa.html) - Richards, Ford and Gandhi's catalog of about 25 architecture patterns plus antipatterns and pitfalls, each rated on its trade-offs. `book` `2026`
+- [Fundamentals of Software Architecture](https://fundamentalsofsoftwarearchitecture.com/) - Richards and Ford's survey of architecture styles and characteristics, in its second edition. `book` `2025`
+- [Learning Domain-Driven Design](https://vladikk.com/page/books/) - Vlad Khononov's guide to the strategic and tactical patterns of domain-driven design. `book` `2021`
+- [Designing Data-Intensive Applications](https://martin.kleppmann.com/2026/03/24/designing-data-intensive-applications-2e.html) - Kleppmann and Riccomini's reference on replication, partitioning, transactions and stream processing, in its second edition. `book` `2026`
 - [Release It!](https://pragprog.com/titles/mnee2/release-it-second-edition/) - Michael Nygard's stability patterns and anti-patterns for production systems. `book` `2018`
 - [Building Microservices](https://samnewman.io/books/building_microservices_2nd_edition/) - Sam Newman's guide to microservice design. `book` `2021`
-- [API Design Patterns](https://www.manning.com/books/api-design-patterns) - JJ Geewax's catalog of web API design patterns. `book` `2021`
 - [SQL Antipatterns](https://pragprog.com/titles/bksqla/sql-antipatterns/) - Bill Karwin's catalog of common database design and query mistakes. `book` `2022`
 
 ## Other Awesome Lists

@@ -200,6 +200,7 @@ A [software design pattern](https://en.wikipedia.org/wiki/Software_design_patter
 
 - ⭐ [Microservices.io](https://microservices.io/patterns/) - Chris Richardson's pattern language for microservices, from service boundaries and sagas to deployment and observability. `catalog` `living`
 - [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html) - The 65 messaging patterns from Hohpe and Woolf. `catalog` `2003`
+- [Apache Camel EIPs](https://camel.apache.org/components/latest/eips/enterprise-integration-patterns.html) - Java DSL examples for splitting, filtering and routing messages with Apache Camel. `catalog` `living`
 - [Patterns of Distributed Systems](https://martinfowler.com/articles/patterns-of-distributed-systems/) - Unmesh Joshi's catalog of consensus, replication and partitioning patterns. `catalog` `2023`
 - [Amazon Builders' Library](https://builder.aws.com/learn/topics/builders-library) - Articles by senior Amazon engineers on retries, backoff, load shedding, shuffle sharding, idempotency and safe deployments. `guide` `living`
 - [Jepsen Consistency Models](https://jepsen.io/consistency) - Reference map of transactional and single-object consistency models and the anomalies each one permits. `catalog` `living`
